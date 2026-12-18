@@ -42,7 +42,7 @@ On the web, RevenueCat identifies a buyer with an anonymous ID stored in the bro
 
 ## Build the apps (EAS)
 
-The bundle identifier and Android package are `eu.simonhaas.daymark`. Run `eas init` once to link an Expo project, then:
+The bundle identifier and Android package are `eu.simonhaas.daymark`. The app is linked to the Expo project `@simonhaas-team/daymark` (project ID in `app.json`). To build and submit:
 
 ```bash
 eas build --profile production --platform all
