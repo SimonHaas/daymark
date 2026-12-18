@@ -23,9 +23,6 @@
       "uploadSourceMaps": true,
       "ios": {
         "uploadDebugSymbols": true
-      },
-      "android": {
-        "uploadDebugSymbols": true
       }
     },
     "production-android-apk": {
