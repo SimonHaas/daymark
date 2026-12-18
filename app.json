@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Daymark",
+    "slug": "daymark",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "daymark",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F5F3EE",
+    "ios": {
+      "bundleIdentifier": "eu.simonhaas.daymark",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "eu.simonhaas.daymark",
+      "adaptiveIcon": {
+        "backgroundColor": "#426B53",
+        "foregroundImage": "./assets/images/adaptive-icon-foreground.png"
+      },
+      "permissions": ["com.android.vending.BILLING"]
+    },
+    "web": {
+      "output": "static",
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F5F3EE",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 96
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

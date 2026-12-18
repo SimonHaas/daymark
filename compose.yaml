@@ -1,0 +1,10 @@
+services:
+  daymark-web:
+    image: ghcr.io/simonhaas/daymark:latest
+    build:
+      context: .
+      args:
+        EXPO_PUBLIC_REVENUECAT_WEB_KEY: ${EXPO_PUBLIC_REVENUECAT_WEB_KEY:-}
+    ports:
+      - "8080:80"
+    restart: unless-stopped
