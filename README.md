@@ -29,6 +29,7 @@ Habits use the storage key `daymark.habits.v1`, the same key as the original sin
 
 - `FREE_HABIT_LIMIT` in `src/constants/brand.ts` sets the free limit (3). When it is reached, the add form is replaced by a card that opens `/unlock`. Habits are never hidden or deleted: an install that already has more habits keeps them all but cannot add more.
 - Purchases go through [RevenueCat](https://www.revenuecat.com/) (`react-native-purchases`), which wraps StoreKit on iOS, Google Play Billing on Android, and RevenueCat Web Billing (Stripe) on the web. `src/services/purchases.tsx` holds the logic.
+- `react-native-purchases` is pinned to version 11. Version 12 installs on iOS only through Swift Package Manager, which is still a preview in Expo SDK 58; with CocoaPods, iOS builds fail because its `PurchasesHybridCommon` 21.x pod isn't published to CocoaPods.
 - Owning the entitlement **`unlimited`** unlocks the app. The last known state is cached on the device, so the unlock also works offline.
 - In a development build without RevenueCat keys, the purchase is simulated so the flow can be tried out. A production build without a key shows the store as unavailable.
 
